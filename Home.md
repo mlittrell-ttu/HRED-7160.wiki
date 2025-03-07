@@ -1,3 +1,1 @@
-# Welcome to the TTU-HRED-Data-Science wiki!
-
-`test`
+This Wiki contains files and content for HRED-7160.
