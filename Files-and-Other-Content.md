@@ -1,1 +1,1 @@
-# This is the place holder for HRED-7160.
+General files and other content will be uploaded here.
